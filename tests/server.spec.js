@@ -38,12 +38,12 @@ describe('server/app.js', function() {
     });
   });
 
-  it('page says CircleCI keeps delivery safe', (done) => {
+  it('page says CircleCI delivers tested updates', (done) => {
     chai.request(server)
       .get('/')
       .end((err, res) => {
         expect(err).not.exist;
-        expect(JSON.stringify(res.text)).to.contain('CircleCI keeps delivery safe');
+        expect(JSON.stringify(res.text)).to.contain('CircleCI delivers tested updates');
         done();
       });
   });
